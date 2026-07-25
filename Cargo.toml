@@ -1,0 +1,13 @@
+[package]
+name = "keccak-selector"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claire B."]
+license = "MIT"
+description = "Compute Ethereum function selectors with local Keccak-256"
+
+[dependencies]
+
+[lib]
+name = "selectors"
+path = "src/lib.rs"
